@@ -1,1 +1,16 @@
-Troubleshooting
+## Table of Contents
+* [For Developers] (#for-developers)
+	* [Working on macOS] (#working-on-macos)
+	* [Working on Linux] (#working-on-linux)
+	* [Working on Windows] (#working-on-windows)
+	* [Contributing] (#contributing)
+		* [Testing] (#testing)
+		* [Style guides] (#style-guides)
+* [For End Users] (#for-end-users)
+	* [Common Problems] (#common-problems)
+		* [Before you start] (#before-you-start)
+		* [OS-specific issues] (#os-specific-issues)
+		* [Additional steps] (#additional-steps)
+	* [Backing up] (#backing-up)
+		* [What to save] (#what-to-save)
+		* [Where to save it] (#where-to-save-it)
