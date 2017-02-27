@@ -1,13 +1,13 @@
 ## Code and UX
 ### Design
-* Jan Herbst
-* Maximillian Am Brunnen
+* [Maximilian am Brunnen] (https://github.com/MaxiaB)
+* [Jan Herbst] (https://github.com/janherbst)
 
 ### Development
-* il8677
-* DyingEcho
-* Maximillian Am Brunnen
+* [il8677] (https://github.com/il8677)
+* [DyingEcho] (https://github.com/DyingEcho)
+* [Maximilian am Brunnen] (https://github.com/MaxiaB)
 
 
 ## Wiki Content
-* DyingEcho
+* [DyingEcho] (https://github.com/DyingEcho)
