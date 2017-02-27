@@ -56,201 +56,399 @@ This is a list of what we expect to be complete, sorted by time.
 # 2017
 ## January
 * **1st:** Lorem ipsum dolor sit amet.
-* **1st:** Lorem ipsum dolor sit amet.
-* **1st:** Lorem ipsum dolor sit amet.
-## February
-* **1st:** Lorem ipsum dolor sit amet.
-* **1st:** Lorem ipsum dolor sit amet.
-* **1st:** Lorem ipsum dolor sit amet.
-## March
-* **1st:** Lorem ipsum dolor sit amet.
-* **1st:** Lorem ipsum dolor sit amet.
-* **1st:** Lorem ipsum dolor sit amet.
-## April
-* **1st:** Lorem ipsum dolor sit amet.
-* **1st:** Lorem ipsum dolor sit amet.
-* **1st:** Lorem ipsum dolor sit amet.
-## May
-* **1st:** Lorem ipsum dolor sit amet.
-* **1st:** Lorem ipsum dolor sit amet.
-* **1st:** Lorem ipsum dolor sit amet.
-## June
-* **1st:** Lorem ipsum dolor sit amet.
-* **1st:** Lorem ipsum dolor sit amet.
-* **1st:** Lorem ipsum dolor sit amet.
-## July
-* **1st:** Lorem ipsum dolor sit amet.
-* **1st:** Lorem ipsum dolor sit amet.
-* **1st:** Lorem ipsum dolor sit amet.
-## August
-* **1st:** Lorem ipsum dolor sit amet.
-* **1st:** Lorem ipsum dolor sit amet.
-* **1st:** Lorem ipsum dolor sit amet.
-## September
-* **1st:** Lorem ipsum dolor sit amet.
-* **1st:** Lorem ipsum dolor sit amet.
-* **1st:** Lorem ipsum dolor sit amet.
-## October
-* **1st:** Lorem ipsum dolor sit amet.
-* **1st:** Lorem ipsum dolor sit amet.
-* **1st:** Lorem ipsum dolor sit amet.
-## November
-* **1st:** Lorem ipsum dolor sit amet.
-* **1st:** Lorem ipsum dolor sit amet.
-* **1st:** Lorem ipsum dolor sit amet.
-## December
-* **1st:** Lorem ipsum dolor sit amet.
-* **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
 
-# 2018
-## January
 * **1st:** Lorem ipsum dolor sit amet.
-* **1st:** Lorem ipsum dolor sit amet.
-* **1st:** Lorem ipsum dolor sit amet.
+
 ## February
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 ## March
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 ## April
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 ## May
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 ## June
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 ## July
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 ## August
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 ## September
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 ## October
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 ## November
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 ## December
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
+
+
+# 2018
+
+## January
+
+* **1st:** Lorem ipsum dolor sit amet.
+
+* **1st:** Lorem ipsum dolor sit amet.
+
+* **1st:** Lorem ipsum dolor sit amet.
+
+## February
+
+* **1st:** Lorem ipsum dolor sit amet.
+
+* **1st:** Lorem ipsum dolor sit amet.
+
+* **1st:** Lorem ipsum dolor sit amet.
+
+## March
+
+* **1st:** Lorem ipsum dolor sit amet.
+
+* **1st:** Lorem ipsum dolor sit amet.
+
+* **1st:** Lorem ipsum dolor sit amet.
+
+## April
+
+* **1st:** Lorem ipsum dolor sit amet.
+
+* **1st:** Lorem ipsum dolor sit amet.
+
+* **1st:** Lorem ipsum dolor sit amet.
+
+## May
+
+* **1st:** Lorem ipsum dolor sit amet.
+
+* **1st:** Lorem ipsum dolor sit amet.
+
+* **1st:** Lorem ipsum dolor sit amet.
+
+## June
+
+* **1st:** Lorem ipsum dolor sit amet.
+
+* **1st:** Lorem ipsum dolor sit amet.
+
+* **1st:** Lorem ipsum dolor sit amet.
+
+## July
+
+* **1st:** Lorem ipsum dolor sit amet.
+
+* **1st:** Lorem ipsum dolor sit amet.
+
+* **1st:** Lorem ipsum dolor sit amet.
+
+## August
+
+* **1st:** Lorem ipsum dolor sit amet.
+
+* **1st:** Lorem ipsum dolor sit amet.
+
+* **1st:** Lorem ipsum dolor sit amet.
+
+## September
+
+* **1st:** Lorem ipsum dolor sit amet.
+
+* **1st:** Lorem ipsum dolor sit amet.
+
+* **1st:** Lorem ipsum dolor sit amet.
+
+## October
+
+* **1st:** Lorem ipsum dolor sit amet.
+
+* **1st:** Lorem ipsum dolor sit amet.
+
+* **1st:** Lorem ipsum dolor sit amet.
+
+## November
+
+* **1st:** Lorem ipsum dolor sit amet.
+
+* **1st:** Lorem ipsum dolor sit amet.
+
+* **1st:** Lorem ipsum dolor sit amet.
+
+## December
+
+* **1st:** Lorem ipsum dolor sit amet.
+
+* **1st:** Lorem ipsum dolor sit amet.
+
+* **1st:** Lorem ipsum dolor sit amet.
+
+
+
 
 
 # 2019
+
 ## January
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 ## February
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 ## March
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 ## April
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 ## May
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 ## June
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 ## July
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 ## August
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 ## September
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 ## October
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 ## November
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 ## December
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
+
+
 
 
 # 2020
+
 ## January
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 ## February
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 ## March
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 ## April
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 ## May
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 ## June
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 ## July
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 ## August
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 ## September
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 ## October
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 ## November
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 ## December
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
+
 * **1st:** Lorem ipsum dolor sit amet.
